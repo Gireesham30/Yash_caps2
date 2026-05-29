@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+Exploratory_Data_Analysis_and_Cleaning.ipynb
+mental_health_social_media_dataset.csv
+train_model.py
